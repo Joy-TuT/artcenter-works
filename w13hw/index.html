@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Interactive Bubbles</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            max-width: 800px;
+            margin: 60px auto;
+            padding: 0 25px;
+            line-height: 1.6;
+            color: #222;
+        }
+
+        h1 {
+            font-size: 36px;
+        }
+
+        p {
+            font-size: 17px;
+            margin-bottom: 25px;
+        }
+
+        img {
+            width: 60%;
+            display: block;
+            margin: 30px auto;
+        }
+
+        iframe {
+            width: 100%;
+            height: auto;
+            aspect-ratio: 16/9;
+            border: none;
+            margin-top: 20px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <h1>Interactive Bubbles</h1>
+
+    <p>
+        For this project, I used a joystick and a photoresistor
+        to control a bubble animation in Processing.
+    </p>
+
+    <p>
+        I connected both sensors to the ESP32 on a breadboard
+        and used Arduino to send three values to Processing
+        through serial communication. Two of them come from
+        the X and Y axes of the joystick, and the third one
+        comes from the photoresistor.
+    </p>
+
+    <img src="w13image1.jpg" alt="Breadboard and ESP32">
+
+    <p>
+        Moving the joystick changes where the bubbles appear.
+        I also wanted to try controlling something without
+        actually touching the controller, so I used light
+        to change the size of the bubbles. When I cover the
+        photoresistor with my hand, the bubbles become larger.
+    </p>
+
+    <p>
+        I added different colors and small reflections to make
+        the bubbles look more transparent. Each bubble floats
+        upward at a slightly different speed and slowly disappears.
+    </p>
+
+    <iframe
+        src="https://www.youtube.com/embed/WAyfh_C022w?si=zI72XpmpskeTwbm-"
+        title="Interactive Bubbles"
+        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+        referrerpolicy="strict-origin-when-cross-origin"
+        allowfullscreen>
+    </iframe>
+
+</body>
+
+</html>
