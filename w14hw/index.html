@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Interactive Synthesizer</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            max-width: 800px;
+            margin: 60px auto;
+            padding: 0 25px;
+            line-height: 1.6;
+            color: #222;
+        }
+
+        h1 {
+            font-size: 36px;
+        }
+
+        p {
+            font-size: 17px;
+            margin-bottom: 25px;
+        }
+
+        img {
+            width: 60%;
+            display: block;
+            margin: 30px auto;
+        }
+
+        iframe {
+            width: 100%;
+            height: auto;
+            aspect-ratio: 16/9;
+            border: none;
+            margin-top: 20px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <h1>Interactive Synthesizer</h1>
+
+    <p>
+        I started with the keyboard instrument we made in class.
+        I wanted to keep playing notes on my laptop while using
+        my other hand to change the sound.
+    </p>
+
+    <p>
+        I connected a joystick, a photoresistor, a potentiometer
+        and a button to the ESP32. I used serial communication
+        to send the values to Processing and the Sound library
+        to generate the notes.
+    </p>
+
+    <img src="w14hwimage.jpg" alt="ESP32 and breadboard setup">
+
+    <p>
+        Moving the joystick changes the volume and how the sound
+        moves between the left and right speakers. I used the knob
+        to control how long each note lasts. Covering the
+        photoresistor makes the sound less bright, and the button
+        switches between two different tones.
+    </p>
+
+    <p>
+        I also added a piano keyboard and moving waves in Processing.
+        The keys light up when I play, and the waves change with
+        the sound.
+    </p>
+
+    <iframe
+        src="https://www.youtube.com/embed/FbIuYUqbyVc?si=WDjnenrcO59qJA1U"
+        title="Interactive Synthesizer"
+        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+        referrerpolicy="strict-origin-when-cross-origin"
+        allowfullscreen>
+    </iframe>
+
+    <p>
+        I designed it for one person to play. I placed the controls
+        close together so I could easily reach them with one hand.
+        I didn't have a specific style of music in mind. I just
+        wanted to play around with different sounds and simple
+        melodies.
+    </p>
+
+</body>
+
+</html>
