@@ -26,9 +26,13 @@
         }
 
         img {
-            width: 60%;
+            width: 100%;
             display: block;
             margin: 30px auto;
+        }
+
+        .first-image {
+            width: 60%;
         }
 
         iframe {
@@ -36,7 +40,7 @@
             height: auto;
             aspect-ratio: 16/9;
             border: none;
-            margin-top: 20px;
+            margin: 20px 0;
         }
     </style>
 </head>
@@ -47,8 +51,8 @@
 
     <p>
         I started with the keyboard instrument we made in class.
-        I wanted to keep playing notes on my laptop while using
-        my other hand to change the sound.
+        I wanted to experiment with different ways of changing
+        the sound while playing.
     </p>
 
     <p>
@@ -58,37 +62,73 @@
         to generate the notes.
     </p>
 
-    <img src="w14hwimage.jpg" alt="ESP32 and breadboard setup">
+    <img class="first-image" src="w14hwimage.jpg"
+         alt="Breadboard and ESP32">
 
     <p>
-        Moving the joystick changes the volume and how the sound
-        moves between the left and right speakers. I used the knob
-        to control how long each note lasts. Covering the
-        photoresistor makes the sound less bright, and the button
-        switches between two different tones.
+        The joystick controls the volume and the left and right
+        audio channels. Turning the knob changes how long each
+        note lasts. I also used a photoresistor to change the
+        brightness of the sound and a button to switch between
+        two different tones.
     </p>
 
     <p>
-        I also added a piano keyboard and moving waves in Processing.
-        The keys light up when I play, and the waves change with
-        the sound.
+        This was my first version. I added a piano keyboard
+        and animated waves in Processing so I could see how
+        the sound changed while playing.
     </p>
 
     <iframe
         src="https://www.youtube.com/embed/FbIuYUqbyVc?si=WDjnenrcO59qJA1U"
-        title="Interactive Synthesizer"
+        title="First Version"
         allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
         referrerpolicy="strict-origin-when-cross-origin"
         allowfullscreen>
     </iframe>
 
     <p>
-        I designed it for one person to play. I placed the controls
-        close together so I could easily reach them with one hand.
-        I didn't have a specific style of music in mind. I just
-        wanted to play around with different sounds and simple
-        melodies.
+        After trying it a few times, I felt that the breadboard
+        was a little difficult to play with all the wires around
+        it. I decided to build a small cardboard case for the
+        instrument.
     </p>
+
+    <img src="w14process.jpg"
+         alt="Building the cardboard case">
+
+    <p>
+        I measured the breadboard and cut several pieces of
+        cardboard. I used hot glue to put them together and
+        cut holes in the top for the joystick, knob and button.
+        I left the front open so I could still adjust the wires
+        if needed.
+    </p>
+
+    <img src="w14final.jpg"
+         alt="Finished cardboard synthesizer">
+
+    <p>
+        I covered the top with orange tape and placed the
+        controls close enough to reach with one hand.
+        It was much easier to move the joystick and turn the
+        knob without accidentally touching the wires.
+    </p>
+
+    <p>
+        I designed it for one person to play. I didn't have
+        a particular genre of music in mind. I was more
+        interested in how the same melody could sound
+        different just by changing a few settings.
+    </p>
+
+    <iframe
+        src="https://www.youtube.com/embed/1QSNjNE9gQQ?si=8UmSDc1ik4V0oX1c"
+        title="Final Interactive Synthesizer"
+        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+        referrerpolicy="strict-origin-when-cross-origin"
+        allowfullscreen>
+    </iframe>
 
 </body>
 
